@@ -1,0 +1,2 @@
+# Reusable CodePipeline for infra repos (plan->approve->apply).
+# Tooling: AWS CodePipeline. Built in: Step 5.

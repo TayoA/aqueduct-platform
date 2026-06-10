@@ -1,0 +1,2 @@
+# Reusable CodePipeline definition for ML repos (source->build->train->gate->deploy->approve).
+# Tooling: AWS CodePipeline (CloudFormation/CDK). Built in: Step 4 (Q16, Q19).

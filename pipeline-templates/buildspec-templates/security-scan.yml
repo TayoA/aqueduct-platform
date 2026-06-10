@@ -1,0 +1,1 @@
+# Shared dependency/security scan. Tooling: CodeBuild + Trivy/Bandit. Built in: Step 4 (Q21).
